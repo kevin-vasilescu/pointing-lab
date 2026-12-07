@@ -1,0 +1,2 @@
+participant,device,block,trial,amplitude,width,start_x,start_y,target_x,target_y,hit_x,hit_y,movement_time_ms,hit,condition
+p1,mouse,1,1,123.99,41.33,0,0,123.99,0,113.99,0,500.0,1,A124W41

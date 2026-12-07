@@ -1,0 +1,17 @@
+{
+  "targetPositions_4_200": [[300, 200], [400, 300], [300, 400], [200, 300]],
+  "sequenceOrder_9": [0, 5, 1, 6, 2, 7, 3, 8, 4, 0],
+  "conditionOrder_0_6": [0, 1, 2, 3, 4, 5],
+  "conditionOrder_7_6": [1, 2, 3, 4, 5, 0],
+  "page_export_rows": [
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 1, "amplitude": 123.99, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 123.99, "target_y": 0, "hit_x": 113.99, "hit_y": 0, "movement_time_ms": 500.0, "hit": 1, "condition": "A124W41"}
+  ],
+  "p1_mouse_rows": [
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 1, "amplitude": 123.99, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 123.99, "target_y": 0, "hit_x": 113.99, "hit_y": 0, "movement_time_ms": 500, "hit": 1, "condition": "A124W41"},
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 2, "amplitude": 123.99, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 123.99, "target_y": 0, "hit_x": 123.99, "hit_y": 0, "movement_time_ms": 600, "hit": 1, "condition": "A124W41"},
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 3, "amplitude": 123.99, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 123.99, "target_y": 0, "hit_x": 133.99, "hit_y": 0, "movement_time_ms": 700, "hit": 1, "condition": "A124W41"},
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 4, "amplitude": 289.31, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 289.31, "target_y": 0, "hit_x": 279.31, "hit_y": 0, "movement_time_ms": 700, "hit": 1, "condition": "A289W41"},
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 5, "amplitude": 289.31, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 289.31, "target_y": 0, "hit_x": 289.31, "hit_y": 0, "movement_time_ms": 800, "hit": 1, "condition": "A289W41"},
+    {"participant": "p1", "device": "mouse", "block": 1, "trial": 6, "amplitude": 289.31, "width": 41.33, "start_x": 0, "start_y": 0, "target_x": 289.31, "target_y": 0, "hit_x": 299.31, "hit_y": 0, "movement_time_ms": 900, "hit": 1, "condition": "A289W41"}
+  ]
+}
