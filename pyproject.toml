@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pointing-lab"
+version = "0.1.0"
+description = "Run a Fitts' law pointing experiment in your browser and analyze it the ISO 9241-9 way."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Kevin-Ayan-Andrei Vasilescu" }]
+keywords = ["hci", "fitts-law", "throughput", "iso-9241-9", "ux-research", "klm"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "typer>=0.9",
+  "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+dev = [
+  "pytest>=7.0",
+  "pytest-cov>=4.0",
+  "hypothesis>=6.0",
+  "ruff>=0.4",
+  "mypy>=1.8",
+  "pandas-stubs>=2.0",
+  "pre-commit>=3.0",
+  "build>=1.0",
+  "twine>=5.0",
+  "pip-audit>=2.6",
+  "openpyxl>=3.1",
+]
+
+[project.scripts]
+pointlab = "pointing_lab.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/kevin-vasilescu/pointing-lab"
+Repository = "https://github.com/kevin-vasilescu/pointing-lab"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pointing_lab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=pointing_lab --cov-report=term-missing --cov-fail-under=90"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "A", "C4", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
